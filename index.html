@@ -14,7 +14,7 @@
 <style>
 :root{--bg:#06131f;--bg2:#0b2234;--card:#0f2b40;--fg:#eaf6ff;--muted:#9fc0d6;--gold:#ffcf5a;--orange:#ff6b3d;--edge:rgba(160,220,245,.18)}
 *{box-sizing:border-box}
-body{margin:0;background:radial-gradient(1000px 600px at 50% -10%,#1d5a7a,transparent 70%),linear-gradient(180deg,var(--bg2),var(--bg));color:var(--fg);font-family:Nunito,system-ui,sans-serif;line-height:1.5}
+body{margin:0;min-height:100vh;background-attachment:fixed;background:radial-gradient(1000px 600px at 50% -10%,#1d5a7a,transparent 70%),linear-gradient(180deg,var(--bg2),var(--bg));color:var(--fg);font-family:Nunito,system-ui,sans-serif;line-height:1.5}
 a{color:var(--gold)}
 .wrap{max-width:980px;margin:0 auto;padding:0 16px}
 header{padding:40px 0 20px;text-align:center}
@@ -34,6 +34,15 @@ h2{font:400 2rem "Lilita One",sans-serif;text-align:center;margin:56px 0 18px}
 .feat p{margin:0;color:var(--muted);font-weight:700;font-size:.95rem}
 .shots{display:flex;gap:14px;overflow-x:auto;padding:6px 2px 16px;scroll-snap-type:x mandatory}
 .shots img{flex:none;width:200px;border-radius:18px;border:1px solid var(--edge);scroll-snap-align:start;box-shadow:0 10px 26px rgba(0,0,0,.4)}
+.fb{max-width:620px;margin:0 auto;background:var(--card);border:1px solid var(--edge);border-radius:20px;padding:22px}
+.fb p{margin:0 0 14px;color:var(--muted);font-weight:700;text-align:center}
+.fb label{display:block;font-weight:900;font-size:.9rem;margin:12px 0 6px}
+.fb input,.fb select,.fb textarea{width:100%;font:700 1rem Nunito,sans-serif;color:var(--fg);background:#081a29;border:1px solid var(--edge);border-radius:12px;padding:11px 12px}
+.fb textarea{min-height:130px;resize:vertical}
+.fb input:focus,.fb select:focus,.fb textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+.fb button{margin-top:16px;width:100%;font:400 1.3rem "Lilita One",sans-serif;color:#2a0d03;background:linear-gradient(180deg,#ff9165,var(--orange) 55%,#f0521f);border:0;border-radius:14px;padding:13px;cursor:pointer;box-shadow:0 5px 0 #c63f17}
+.fb small{display:block;margin-top:12px;color:var(--muted);font-weight:700;text-align:center;font-size:.82rem}
+.hp{position:absolute;left:-9999px}
 footer{margin:60px 0 0;padding:28px 0 40px;border-top:1px solid var(--edge);text-align:center;color:var(--muted);font-weight:700;font-size:.92rem}
 footer nav{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-bottom:12px}
 </style>
@@ -71,12 +80,32 @@ footer nav{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-bo
     <img src="img/shot5.jpg" alt="Skins and pets" loading="lazy">
   </div>
 
+  <h2 id="feedback">Send feedback</h2>
+  <form class="fb" action="https://formsubmit.co/einsidrjoli12@gmail.com" method="POST">
+    <p>Found a bug, have an idea, or just want to say hi? It goes straight to me, the developer. Only I can see it.</p>
+    <input type="hidden" name="_subject" value="Bobber &amp; Brine feedback">
+    <input type="hidden" name="_next" value="https://einsidrjoli12-lgtm.github.io/thanks.html">
+    <input type="hidden" name="_template" value="table">
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label for="topic">What is it about?</label>
+    <select id="topic" name="Topic"><option>Idea or suggestion</option><option>Bug or problem</option><option>Purchases or ads</option><option>Just saying hi</option></select>
+    <label for="msg">Your message</label>
+    <textarea id="msg" name="Message" required maxlength="3000" placeholder="Tell me anything…"></textarea>
+    <label for="name">Name or nickname (optional)</label>
+    <input id="name" name="Name" maxlength="80" placeholder="Fisher123">
+    <label for="mail">Email (optional, only if you want a reply)</label>
+    <input id="mail" type="email" name="email" maxlength="120" placeholder="you@example.com">
+    <button type="submit">Send 🎣</button>
+    <small>Your message is only used to improve the game and to reply to you. See the <a href="https://einarsgames.itch.io/bobber-brine-privacy-policy">privacy policy</a>.</small>
+  </form>
+
   <footer>
     <nav>
       <a href="https://play.google.com/store/apps/details?id=com.einarsgames.bobberbrine" rel="noopener">Google Play</a>
       <a href="https://einarsgames.itch.io/bobberbrine" rel="noopener">Play in your browser</a>
       <a href="https://einarsgames.itch.io/bobber-brine-privacy-policy" rel="noopener">Privacy policy</a>
-      <a href="mailto:einsidrjoli12@gmail.com">Contact</a>
+      <a href="#feedback">Feedback</a>
+      <a href="mailto:einsidrjoli12@gmail.com">Email</a>
     </nav>
     © 2026 EinarsGames · Made by one person 🎣
   </footer>
