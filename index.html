@@ -81,18 +81,19 @@ footer nav{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-bo
   </div>
 
   <h2 id="feedback">Send feedback</h2>
-  <form class="fb" action="https://formsubmit.co/einsidrjoli12@gmail.com" method="POST">
+  <form class="fb" action="https://api.web3forms.com/submit" method="POST">
     <p>Found a bug, have an idea, or just want to say hi? It goes straight to me, the developer. Only I can see it.</p>
-    <input type="hidden" name="_subject" value="Bobber &amp; Brine feedback">
-    <input type="hidden" name="_next" value="https://einsidrjoli12-lgtm.github.io/thanks.html">
-    <input type="hidden" name="_template" value="table">
-    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <input type="hidden" name="access_key" value="1de10d82-69ab-4afb-bb71-08cfac85ec9b">
+    <input type="hidden" name="subject" value="Bobber &amp; Brine feedback">
+    <input type="hidden" name="from_name" value="Bobber &amp; Brine website">
+    <input type="hidden" name="redirect" value="https://einsidrjoli12-lgtm.github.io/thanks.html">
+    <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
     <label for="topic">What is it about?</label>
     <select id="topic" name="Topic"><option>Idea or suggestion</option><option>Bug or problem</option><option>Purchases or ads</option><option>Just saying hi</option></select>
     <label for="msg">Your message</label>
     <textarea id="msg" name="Message" required maxlength="3000" placeholder="Tell me anything…"></textarea>
     <label for="name">Name or nickname (optional)</label>
-    <input id="name" name="Name" maxlength="80" placeholder="Fisher123">
+    <input id="name" name="name" maxlength="80" placeholder="Fisher123">
     <label for="mail">Email (optional, only if you want a reply)</label>
     <input id="mail" type="email" name="email" maxlength="120" placeholder="you@example.com">
     <button type="submit">Send 🎣</button>
