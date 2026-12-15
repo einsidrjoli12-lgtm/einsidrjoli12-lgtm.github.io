@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "id": "contest-pet-2026",
+      "pin": true,
+      "icon": "🎨",
+      "date": "2026-12-16",
+      "until": "2026-12-28",
+      "title": "Skin contest: design a dock pet!",
+      "short": "The winning pet goes into the game, with your name on it.",
+      "body": "Design the next dock pet for Bobber & Brine. The winning idea goes into the game in January, with your name on it.\n\nPost a drawing or just an idea on r/BobberAndBrine before Dec 28. Most upvotes wins.",
+      "button": { "label": "Enter on Reddit", "url": "https://www.reddit.com/r/BobberAndBrine/" }
+    },
+    {
+      "id": "winter-2026",
+      "icon": "❄",
+      "date": "2026-12-15",
+      "until": "2027-01-06",
+      "title": "The Winter World is open",
+      "body": "Four snowy waters, 24 new fish and 6 winter skins to earn. Find it in the Waters tab until Jan 6."
+    }
+  ]
+}
