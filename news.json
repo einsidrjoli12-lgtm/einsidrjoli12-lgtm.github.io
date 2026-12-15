@@ -9,7 +9,11 @@
       "title": "Skin contest: design a dock pet!",
       "short": "The winning pet goes into the game, with your name on it.",
       "body": "Design the next dock pet for Bobber & Brine. The winning idea goes into the game in January, with your name on it.\n\nPost a drawing or just an idea on r/BobberAndBrine before Dec 28. Most upvotes wins.",
-      "button": { "label": "Enter on Reddit", "url": "https://www.reddit.com/u/EinarsGames/s/FH4pi48m4w" }
+      "button": {
+        "label": "Enter on Reddit",
+        "url": "https://www.reddit.com/u/EinarsGames/s/FH4pi48m4w"
+      },
+      "image": "img/contest-dock-pet.png"
     },
     {
       "id": "winter-2026",
