@@ -16,6 +16,15 @@
       "image": "img/contest-dock-pet.png"
     },
     {
+      "id": "playpoints-coupon-2026",
+      "icon": "🎟",
+      "date": "2026-12-22",
+      "until": "2027-02-20",
+      "title": "Play Points coupon: money off the shop",
+      "short": "Swap some Google Play Points for a coupon in the Bobber & Brine shop.",
+      "body": "Got Google Play Points? Swap some for a coupon that takes money off anything in the Bobber & Brine shop, Supporter Pack included.\n\nOpen the Play Store, tap your profile picture, then Play Points, and find Bobber & Brine. One coupon per player, until Feb 20.\n\nFor now it's only in the US, UK, Germany and Australia."
+    },
+    {
       "id": "winter-2026",
       "icon": "❄",
       "date": "2026-12-15",
