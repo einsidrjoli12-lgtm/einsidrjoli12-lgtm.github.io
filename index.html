@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EinarsGames – cozy games made in Iceland</title>
-<meta name="description" content="EinarsGames is a one-person game studio in Iceland. Makers of Bobber & Brine, a cozy idle fishing game, free on Google Play.">
+<title>EinarsGames – games made in Iceland</title>
+<meta name="description" content="EinarsGames is a one-person game studio in Iceland. Makers of Bobber & Brine, a cozy idle fishing game on Google Play, and HYPERLANE, a neon space shooter coming soon.">
 <meta property="og:title" content="EinarsGames">
-<meta property="og:description" content="Cozy games made by one person in Iceland. Play Bobber & Brine free on Google Play.">
+<meta property="og:description" content="Games made by one person in Iceland. Play Bobber & Brine free on Google Play. HYPERLANE coming soon.">
 <meta property="og:image" content="https://einsidrjoli12-lgtm.github.io/img/banner.jpg">
 <link rel="icon" href="img/einarsgames-icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,6 +46,12 @@ h2{font:400 2rem/1.1 "Lilita One",sans-serif;margin:56px 0 16px}
 .more{font-weight:900;text-decoration:none;padding:12px 4px}
 .shots{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:14px}
 .shots img{width:100%;border-radius:16px;border:1px solid var(--edge);box-shadow:0 10px 26px rgba(0,0,0,.35);display:block}
+.feature.hl{margin-top:0;border-color:rgba(255,61,200,.35)}
+.feature.hl .art{background:#120a24 url(img/hyperlane/feature.jpg) left center/cover}
+.feature.hl .badge{background:#ff3dc8;color:#1a0520}
+.feature.hl .gamehead img{box-shadow:0 0 0 3px #ff3dc8,0 10px 24px rgba(0,0,0,.45)}
+.cta{display:inline-block;padding:12px 20px;border-radius:14px;background:linear-gradient(180deg,#ff7ad9,#ff3dc8 55%,#d01fa3);color:#1a0520;text-decoration:none;font:400 1.2rem "Lilita One",sans-serif;box-shadow:0 4px 0 #8a1470}
+.cta:hover{filter:brightness(1.06)}
 .soon{position:relative;display:grid;grid-template-columns:160px 1fr;gap:22px;align-items:center;padding:24px;border-radius:24px;border:2px dashed rgba(255,207,90,.4);background:repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 14px,transparent 14px 28px),#0b2234}
 .mystery{width:160px;height:160px;border-radius:36px;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#24506b,#0a1c2a);box-shadow:0 0 0 3px rgba(255,207,90,.5),0 16px 36px rgba(0,0,0,.45);font:400 5rem/1 "Lilita One",sans-serif;color:var(--gold)}
 .soon .tag{display:inline-block;padding:4px 12px;border-radius:999px;background:#38556a;color:#e6f2f8;font-weight:900;font-size:.8rem;letter-spacing:.5px}
@@ -85,8 +91,8 @@ footer nav{display:flex;gap:6px 16px;flex-wrap:wrap}
   </div>
 
   <section class="hero">
-    <h1>Cozy games, made by <span>one person</span> in Iceland</h1>
-    <p>Small games you can relax with, built one week at a time.</p>
+    <h1>Games made by <span>one person</span> in Iceland</h1>
+    <p>A cozy fishing game out now, and a neon space shooter on the way.</p>
   </section>
 
   <h2 id="games">Out now</h2>
@@ -114,12 +120,16 @@ footer nav{display:flex;gap:6px 16px;flex-wrap:wrap}
   </div>
 
   <h2>Coming soon</h2>
-  <article class="soon">
-    <div class="mystery" aria-hidden="true">?</div>
-    <div>
-      <span class="tag">IN THE WORKS</span>
-      <h3>Game number two</h3>
-      <p>Something new is on the way. It's early, so the name stays secret for now. Follow along on the socials or check the news to see it first.</p>
+  <article class="feature hl">
+    <a class="art" href="hyperlane.html" aria-label="HYPERLANE"><span class="badge">TESTERS WANTED</span></a>
+    <div class="info">
+      <div class="gamehead"><img src="img/hyperlane/icon.png" alt=""><div><h3>HYPERLANE</h3><small>NEON SPACE SHOOTER</small></div></div>
+      <p>Fly a small ship down three neon lanes. Dodge walls and lasers, blast drones, and ride the beat through 80 levels and 13 bosses, each with its own synthwave song.</p>
+      <ul class="facts"><li>🚀 80 levels</li><li>👾 13 bosses</li><li>🎵 Synthwave</li><li>♾️ Endless mode</li></ul>
+      <div class="acts">
+        <a class="cta" href="hyperlane.html#test">Become a tester</a>
+        <a class="more" href="hyperlane.html">More about the game →</a>
+      </div>
     </div>
   </article>
 
@@ -152,7 +162,7 @@ footer nav{display:flex;gap:6px 16px;flex-wrap:wrap}
     <input type="hidden" name="redirect" value="https://einsidrjoli12-lgtm.github.io/thanks.html">
     <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
     <label for="game">Which game?</label>
-    <select id="game" name="Game"><option>Bobber &amp; Brine</option><option>The new game</option><option>Something else</option></select>
+    <select id="game" name="Game"><option>Bobber &amp; Brine</option><option>HYPERLANE</option><option>Something else</option></select>
     <label for="topic">What is it about?</label>
     <select id="topic" name="Topic"><option>Idea or suggestion</option><option>Bug or problem</option><option>Purchases or ads</option><option>Just saying hi</option></select>
     <label for="msg">Your message</label>
@@ -169,6 +179,7 @@ footer nav{display:flex;gap:6px 16px;flex-wrap:wrap}
     <span>© 2026 EinarsGames</span>
     <nav>
       <a href="bobber-and-brine.html">Bobber &amp; Brine</a>
+      <a href="hyperlane.html">HYPERLANE</a>
       <a href="news.html">News</a>
       <a href="privacy.html">Privacy policy</a>
       <a href="mailto:einsidrjoli12@gmail.com">einsidrjoli12@gmail.com</a>
